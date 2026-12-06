@@ -1,0 +1,21 @@
+{
+  "_note": "PLACEHOLDER prices for illustration only. Replace every cost with your own quotes.",
+  "currency": "USD",
+  "years": 10,
+  "discount_rate": 0.08,
+  "links": [
+    {"name": "dc-a to dc-b", "km": 25, "key_bps": 1000},
+    {"name": "hq to dr-site", "km": 140, "key_bps": 1000},
+    {"name": "branch metro", "km": 8, "key_bps": 256, "fiber_owned": true}
+  ],
+  "qkd": {
+    "max_span_km": 80, "rate_at_0km_bps": 1000000, "fiber_db_per_km": 0.2, "extra_loss_db": 3,
+    "device_pair_capex": 200000, "trusted_node_capex": 150000, "integration_capex": 20000,
+    "maintenance_pct": 0.12, "fiber_per_km_year": 1500, "trusted_node_opex_year": 40000,
+    "power_kw_per_device": 0.5, "power_price_kwh": 0.15, "auth_cost_year": 2000, "replace_years": 7
+  },
+  "pqc": {
+    "endpoint_capex": 5000, "endpoint_license_year": 1000, "engineering_hours": 120, "hour_rate": 120,
+    "remigrate_years": 5, "remigrate_hours": 40
+  }
+}

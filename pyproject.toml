@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsec-tco"
+version = "0.1.0"
+description = "Total cost of ownership for securing network links against quantum attacks: QKD vs post-quantum cryptography vs both, with trusted nodes, key rates and NPV."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qsec-tco = "qsec_tco.cli:main"
+
+[tool.setuptools]
+packages = ["qsec_tco"]
