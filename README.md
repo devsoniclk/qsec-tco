@@ -13,6 +13,12 @@ The scenario lists links (distance, required key rate, owned or leased fibre) an
 
 **The example costs are placeholders.** Replace every figure with your own quotes.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/qsec-tco.git"
+```
+
 ## Context
 
 The UK NCSC and the US NSA recommend PQC over QKD for most uses, citing cost, infrastructure and authentication. Some sectors still deploy QKD for specific links. This tool does not take a side: it makes the cost structure explicit so the comparison is fair.
